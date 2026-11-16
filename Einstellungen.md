@@ -111,6 +111,7 @@ Die Skin-Einstellungen öffnest du über **Einstellungen → Skin-Einstellungen*
 | Kodi neu starten | Startet die Kodi-Anwendung neu. | aus |
 | Skin neu laden | Lädt den Skin neu. Nützlich nach Änderungen an Skin-Dateien. | aus |
 | Abmelden | Meldet das aktuelle Profil ab. | an |
+| Feedback senden | Öffnet das Feedback-Fenster: QR-Code zur Seite für Wünsche und Fehlermeldungen und die Angaben für deine Meldung. | an |
 
 ## Erweitert
 

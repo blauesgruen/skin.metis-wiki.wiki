@@ -138,13 +138,13 @@ Kacheln, Schaukasten** und **Fanart**. Jede Bibliothek merkt sich ihre Ansicht.
 ## Motive, Farben und saisonale Effekte
 
 Neben dem Standard gibt es **Vorlagen** (Kante, Papier, Beton) und **Motive** (Motocross, Klettern, Bouldern,
-Computer-Nerd), die Kachelformen, Fokusrahmen, Schrift und einen eigenen Hintergrundeffekt mitbringen. Dazu kommen vier
+FLYNN), die Kachelformen, Fokusrahmen, Schrift und einen eigenen Hintergrundeffekt mitbringen. Dazu kommen vier
 Farbschemata, sieben Akzentfarben plus eigene oder zufällige Farbe und **saisonale Effekte** zu Jahreszeit und
 Feiertagen. Alles im Detail mit Bildern: **[Motive und Aussehen](Motive)**.
 
 | | | |
 |---|---|---|
-| ![Motocross](bilder/theme_motocross.jpg) | ![Computer-Nerd](bilder/theme_nerd.jpg) | ![Bouldern](bilder/theme_bouldern.jpg) |
+| ![Motocross](bilder/theme_motocross.jpg) | ![FLYNN](bilder/theme_flynn.jpg) | ![Bouldern](bilder/theme_bouldern.jpg) |
 
 ## Einstellungen mit Erklärung
 

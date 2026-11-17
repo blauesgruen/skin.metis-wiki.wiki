@@ -23,8 +23,8 @@ Die Skin-Einstellungen öffnest du über **Einstellungen → Skin-Einstellungen*
 
 | Einstellung | Wirkung | Standard |
 |---|---|---|
-| Farbschema, Vorlage und Schrift | Öffnet die Kodi-Oberflächeneinstellungen. Dort wählst du Farbschema (Dunkel, Hell, OLED, Kontrast), unter Theme die Vorlage (Formen: Standard, Kante, Papier, Beton; Motive: Computer-Nerd, Motocross, Klettern, Bouldern) und die Schriftgröße. | – |
-| Akzentfarbe | Legt die Farbe für Fokus, Hervorhebungen und Fortschrittsbalken fest. Bei einem Motiv-Theme nimmt Standard die Farbe des Motivs (Motocross Orange, Computer-Nerd Grün, Klettern Sand, Bouldern Gelb). | Standard (aus dem Farbschema) |
+| Farbschema, Vorlage und Schrift | Öffnet die Kodi-Oberflächeneinstellungen. Dort wählst du Farbschema (Dunkel, Hell, OLED, Kontrast), unter Theme die Vorlage (Formen: Standard, Kante, Papier, Beton; Motive: FLYNN, Motocross, Klettern, Bouldern) und die Schriftgröße. | – |
+| Akzentfarbe | Legt die Farbe für Fokus, Hervorhebungen und Fortschrittsbalken fest. Bei einem Motiv-Theme nimmt Standard die Farbe des Motivs (Motocross Orange, FLYNN Grün, Klettern Sand, Bouldern Gelb). | Standard (aus dem Farbschema) |
 | Zufällige Akzentfarbe bei jedem Start | Wählt bei jedem Start von Kodi zufällig eine der Akzentfarben. Die Farbe bleibt bis zum nächsten Start. Nicht bei Motiv-Themes - die bringen ihre eigene Farbe mit. | an |
 | Eigene Akzentfarbe | Öffnet den Farbwähler, um eine beliebige Akzentfarbe festzulegen. | – |
 | Artwork als Hintergrund | Zeigt das Fanart des fokussierten Eintrags als Hintergrund. | an |
@@ -33,7 +33,7 @@ Die Skin-Einstellungen öffnest du über **Einstellungen → Skin-Einstellungen*
 | Kacheln leicht durchsichtig | Graue Kacheln (Wetter, Smart Home, Zentrale, Einstellungen, Karten ohne Bild) lassen den Hintergrund leicht durchscheinen. Der Skin lädt beim Umschalten neu. | an |
 | Saisonale Akzente | Feiertagseffekt: Schnee, Konfetti oder Blüten im Hintergrund der Startseite an Feiertagen wie Weihnachten, Silvester und Ostern, dazu ein dezentes Leuchten und ein kleines Symbol neben dem Logo, passend zu Jahreszeit und Feiertagen. Kann zusammen mit dem Jahreszeit- und dem Motiv-Effekt erscheinen. Die Teilchen sind bei reduzierten Animationen automatisch aus. | an |
 | Saisonale Effekte | Jahreszeit-Effekt: im Herbst sanft fallendes Laub, im Winter Schnee im Hintergrund der Startseite. Unabhängig von den anderen Schaltern und zusammen mit Feiertags- und Motiv-Effekt möglich, etwa Laub und Schnee im Advent. Bei reduzierten Animationen automatisch aus. | an |
-| Motiv-Effekt | Zeigt den Hintergrundeffekt des Motiv-Themes: Bits (Computer-Nerd), Staub (Motocross) oder Kreide (Klettern, Bouldern). Unabhängig von den anderen Schaltern und zusammen mit Feiertags- und Jahreszeit-Effekt möglich. Bei reduzierten Animationen automatisch aus. | an |
+| Motiv-Effekt | Zeigt den Hintergrundeffekt des Motiv-Themes: Bits (FLYNN), Staub (Motocross) oder Kreide (Klettern, Bouldern). Unabhängig von den anderen Schaltern und zusammen mit Feiertags- und Jahreszeit-Effekt möglich. Bei reduzierten Animationen automatisch aus. | an |
 | Lichtstreif | Ein weicher Lichtstreif in der Akzentfarbe gleitet ab und zu an der Trennlinie über den Inhaltszeilen der Startseite entlang. Bei reduzierten Animationen automatisch aus. | an |
 | Wettertexte | Einheitlich: ein kurzer, vollständig übersetzter Text zum Wettercode (viele Wetterdienste liefern englische Texte, die Kodi nur Wort für Wort übersetzt, z. B. „Mainly Bewölkt“). Vom Wetterdienst: die ausführlicheren Originaltexte. | Einheitlich |
 | Standard-Hintergrund | Bild, das gezeigt wird, wenn kein Artwork vorhanden ist. Leer lassen für einen einfarbigen Hintergrund. | – |

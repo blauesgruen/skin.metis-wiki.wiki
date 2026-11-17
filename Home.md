@@ -42,7 +42,7 @@ deine Musik, nicht der Skin selbst.
 <table>
 <tr>
 <td><a href="Motive"><img src="bilder/theme_motocross.jpg" alt="Motiv Motocross" width="260"></a></td>
-<td><a href="Motive"><img src="bilder/theme_nerd.jpg" alt="Motiv Computer-Nerd" width="260"></a></td>
+<td><a href="Motive"><img src="bilder/theme_flynn.jpg" alt="Motiv FLYNN" width="260"></a></td>
 <td><a href="Motive"><img src="bilder/theme_klettern.jpg" alt="Motiv Klettern" width="260"></a></td>
 </tr>
 <tr>

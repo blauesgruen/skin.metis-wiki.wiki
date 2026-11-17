@@ -73,7 +73,7 @@ Hintergrund schwebt **Kreidestaub**.
 
 ![Bouldern](bilder/theme_bouldern.jpg)
 
-### Computer-Nerd
+### FLYNN
 
 Kacheln mit Pixel-Treppen an den Ecken, grüne Leiterbahnen auf den Covern, Speicheradresse **0x01** am markierten
 Eintrag, Fortschritt in Blöcken. Ganze Oberfläche in der Terminal-Schrift *IBM Plex Mono*, Positionen als „[3/21]“,
@@ -81,7 +81,7 @@ Farbe Grün. Im Hintergrund fallen **Bits** (0 und 1) wie im Terminal.
 
 | | |
 |---|---|
-| ![Computer-Nerd Startseite](bilder/theme_nerd.jpg) | ![Computer-Nerd Poster](bilder/theme_nerd_poster.jpg) |
+| ![FLYNN Startseite](bilder/theme_flynn.jpg) | ![FLYNN Poster](bilder/theme_flynn_poster.jpg) |
 
 ## Farbschemata
 

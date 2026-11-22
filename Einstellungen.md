@@ -23,7 +23,8 @@ Die Skin-Einstellungen öffnest du über **Einstellungen → Skin-Einstellungen*
 
 | Einstellung | Wirkung | Standard |
 |---|---|---|
-| Farbschema, Vorlage und Schrift | Öffnet die Kodi-Oberflächeneinstellungen. Dort wählst du Farbschema (Dunkel, Hell, OLED, Kontrast), unter Theme die Vorlage (Formen: Standard, Kante, Papier, Beton; Motive: FLYNN, Motocross, Klettern, Bouldern) und die Schriftgröße. | – |
+| Farbschema, Vorlage und Schrift | Öffnet die Kodi-Oberflächeneinstellungen. Dort wählst du Farbschema (Dunkel, Hell, OLED, Kontrast), unter Theme die Vorlage (Formen: Standard, Kante, Papier, Beton; Motive: FLYNN, Motocross, Klettern, Bouldern) und die Schrift. | – |
+| Schriftgröße | Vergrößert alle Texte, für jede Schrift einschließlich der Motivschriften. Normal ist die ursprüngliche Größe; bei größeren Stufen werden lange Titel öfter gekürzt. | Normal |
 | Akzentfarbe | Legt die Farbe für Fokus, Hervorhebungen und Fortschrittsbalken fest. Bei einem Motiv-Theme nimmt Standard die Farbe des Motivs (Motocross Orange, FLYNN Grün, Klettern Sand, Bouldern Gelb). | Standard (aus dem Farbschema) |
 | Zufällige Akzentfarbe bei jedem Start | Wählt bei jedem Start von Kodi zufällig eine der Akzentfarben. Die Farbe bleibt bis zum nächsten Start. Nicht bei Motiv-Themes - die bringen ihre eigene Farbe mit. | an |
 | Eigene Akzentfarbe | Öffnet den Farbwähler, um eine beliebige Akzentfarbe festzulegen. | – |

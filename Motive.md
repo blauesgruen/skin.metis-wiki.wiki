@@ -8,7 +8,8 @@ Das Aussehen von Metis setzt sich aus vier Teilen zusammen, die du frei kombinie
 4. **Effekte** – saisonale Akzente, Hintergrundeffekte und Lichtstreif
 
 Theme, Farbschema und Schrift wählst du unter **Skin-Einstellungen → Design und Vorlagen → Farbschema, Vorlage und
-Schrift** (das öffnet Kodis Oberflächeneinstellungen). Alles andere steht direkt in **Design und Vorlagen**.
+Schrift** (das öffnet Kodis Oberflächeneinstellungen). Alles andere steht direkt in **Design und Vorlagen**, auch die
+**Schriftgröße** (Normal, Groß, Sehr groß), die für jede Schrift und jedes Motiv gilt.
 
 - [Standard und Vorlagen](#standard-und-vorlagen)
 - [Motive](#motive)

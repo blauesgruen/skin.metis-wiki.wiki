@@ -67,7 +67,7 @@ Untermenü. Der Bereich ist dann schon vorgewählt.
 ## Zentrale
 
 Die **Zentrale** ist ein eigener Bereich mit Live-Kacheln: laufende Wiedergabe, Unwetterwarnung, Wetter, laufende und
-nächste Aufnahme, Bibliothek, Addon-Updates, System (CPU und Arbeitsspeicher), Speicherplatz, Netzwerk und
+nächste Aufnahme, Bibliothek, Addon-Updates, System (CPU, Arbeitsspeicher, Kodi- und Skin-Version), Speicherplatz, Netzwerk und
 Netzwerkgeräte. Jede Kachel führt mit OK direkt an die passende Stelle. Mit Skinhelper Ping lassen sich Server
 anzeigen und per Wake on LAN aufwecken.
 
@@ -165,4 +165,5 @@ Feiertagen. Alles im Detail mit Bildern: **[Motive und Aussehen](Motive)**.
 - **TV-Sicherheitsrand**: rückt alles 5 % vom Rand weg, wenn der Fernseher den Bildrand abschneidet.
 - **Touch und Maus**: Laschen an den Rändern öffnen Menü und Optionen, Wischen blättert.
 - **Animationen reduzieren** für langsame Geräte – schaltet auch alle Hintergrundeffekte ab.
-- **Schriftgrößen**: Standard, Groß und Noto (für viele Schriftsysteme).
+- **Schriftgröße** Normal, Groß oder Sehr groß – für jede Schrift, auch die Motivschriften (Design und Vorlagen →
+  Schriftgröße); dazu die Schrift Noto für viele Schriftsysteme.

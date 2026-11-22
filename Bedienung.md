@@ -89,7 +89,8 @@ als Startseiten-Zeile.
 ## Wiedergabe
 
 - **Info** zeigt Titel, Fortschritt und technische Angaben (Auflösung, Ton, Sprache als Fahne).
-- **OSD** (OK während der Wiedergabe): links Spuren/Untertitel/Einstellungen, Mitte Steuerung, rechts Extras.
+- **OSD** (OK während der Wiedergabe): links Spuren/Untertitel/Einstellungen, Mitte Steuerung, rechts Extras;
+  rechts über dem Fortschritt steht, was als Nächstes kommt.
 - Läuft etwas im Hintergrund, zeigt der **Mini-Player** oben in der Mitte Titel, Zeit und Fortschritt;
   OK bzw. Klick öffnet das Vollbild.
 - In den letzten Sekunden kündigt eine Karte an, was als Nächstes kommt.

@@ -94,8 +94,9 @@ als Startseiten-Zeile.
   OK bzw. Klick öffnet das Vollbild.
 - In den letzten Sekunden kündigt eine Karte an, was als Nächstes kommt.
 - **Musik-Vollbild**: Cover mit drehender CD oder Schallplatte, Biografie und Liedtext (mit Addons). Bei **Radio**
-  steht das Senderlogo auf einer hellen Kachel. Die Taste **Info** blendet alle Einblendungen aus und wieder ein –
-  ohne Visualisierung sind sie anfangs sichtbar, mit Visualisierung anfangs ausgeblendet.
+  steht das Senderlogo auf einer hellen Kachel. Die Taste **Info** oder der Knopf mit dem **Auge** im OSD blendet die
+  Titelinfos aus und wieder ein; die Wahl bleibt erhalten, das Symbol zeigt sie (offenes Auge = an). Bei Pause und
+  beim Spulen sind die Infos immer zu sehen, bei einem Titelwechsel erscheint kurz eine Titelkarte.
 
 ## Saisonale Akzente und Effekte
 

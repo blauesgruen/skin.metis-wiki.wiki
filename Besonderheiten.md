@@ -110,7 +110,8 @@ Kacheln, Schaukasten** und **Fanart**. Jede Bibliothek merkt sich ihre Ansicht.
 - Mit Artist Slideshow: **Bilder des Künstlers** als Hintergrund und seine **Biografie**.
 - Mit CU LRC Lyrics: **Liedtexte**, bei LRC-Dateien zeitgenau mitlaufend.
 - Bei **Internetradio** steht das Senderlogo auf einer hellen Kachel.
-- Die Taste **Info** blendet alle Einblendungen aus und wieder ein; bei einem Titelwechsel erscheint kurz eine Titelkarte.
+- Die Taste **Info** oder der **Augen-Knopf** im OSD blendet die Titelinfos aus und wieder ein; die Wahl bleibt erhalten.
+  Bei Pause sind sie immer zu sehen, bei einem Titelwechsel erscheint kurz eine Titelkarte.
 
 | | |
 |---|---|

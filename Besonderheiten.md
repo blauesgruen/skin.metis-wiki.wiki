@@ -109,9 +109,9 @@ Kacheln, Schaukasten** und **Fanart**. Jede Bibliothek merkt sich ihre Ansicht.
 - Hinter dem Cover **dreht sich eine Scheibe**: das CD-Bild des Albums oder eine Schallplatte mit dem Cover als Etikett.
 - Mit Artist Slideshow: **Bilder des Künstlers** als Hintergrund und seine **Biografie**.
 - Mit CU LRC Lyrics: **Liedtexte**, bei LRC-Dateien zeitgenau mitlaufend.
-- Mit **Soloist** (Spotify Connect): Titel, Interpret, Cover und Liedlänge. Der Strom liefert keine Position im Lied,
-  darum zeigt der Skin dann weder Zeit noch Fortschritt; Spulen, Zufall, Wiederholen, Wiedergabeliste und Liedtexte
-  sind ausgeblendet, Vor und Zurück funktionieren.
+- Mit **Soloist** (Spotify Connect): Titel, Interpret, Cover, Songzeit, Restzeit und Fortschritt kommen direkt aus
+  Soloist (Kodis eigene Zeit passt bei diesem Strom nicht). Spulen, Zufall, Wiederholen, Wiedergabeliste und
+  Liedtexte sind ausgeblendet, Vor und Zurück funktionieren.
 - Bei **Internetradio** steht das Senderlogo auf einer hellen Kachel.
 - Die Taste **Info** oder der **Augen-Knopf** im OSD blendet die Titelinfos aus und wieder ein; die Wahl bleibt erhalten.
   Bei Pause sind sie immer zu sehen, bei einem Titelwechsel erscheint kurz eine Titelkarte.

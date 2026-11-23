@@ -84,7 +84,7 @@ Knöpfe und Zeilen aus. Die Liste mit Status und Installationsknopf findest du u
 | Library Data Provider | Zeile „Nächste Folgen“ |
 | Fritz Smart Home (script.program.fritzact) | FRITZ!DECT-Geräte als Zeile mit Schaltern |
 | Skinhelper Ping | Server-Status und Aufwecken (Wake on LAN) in Zentrale und Energiemenü |
-| Soloist (service.soloist) | Spotify Connect: Titel, Interpret und Cover im Musik-Player; ohne Wiedergabezeit, ohne Liedtexte |
+| Soloist (service.soloist) | Spotify Connect: Titel, Interpret, Cover und Songzeit im Musik-Player; ohne Liedtexte |
 | Autocompletion | Vorschläge über der Bildschirmtastatur |
 | Image Resource Select | Bildpakete (Wetter, Studios, Genres …) bequem auswählen |
 

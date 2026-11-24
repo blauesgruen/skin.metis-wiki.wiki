@@ -93,6 +93,8 @@ Kacheln, Schaukasten** und **Fanart**. Jede Bibliothek merkt sich ihre Ansicht.
 - **Springen per Zifferntaste** wie beim SMS-Tippen; beim schnellen Blättern zeigt ein großer Buchstabe, wo du bist.
 - **Erzeugte Altersplaketten** (FSK, MPAA, TV) und Genre-Symbole – ohne zusätzliche Bildpakete.
 - Bei Serien zeigt die Kachel, wie viele Folgen noch offen sind, und die Info bietet **„Weiter mit“** der nächsten Folge.
+- Addons in der **Detailliste**: rechts die Version und der Status (Update verfügbar, deaktiviert, defekt oder veraltet,
+  in Repositorys „installiert“).
 
 | | |
 |---|---|
@@ -123,7 +125,10 @@ Kacheln, Schaukasten** und **Fanart**. Jede Bibliothek merkt sich ihre Ansicht.
 ## Wiedergabe
 
 - **Video-OSD** in drei Gruppen: links Spuren, Untertitel und Einstellungen, in der Mitte die Steuerung, rechts Extras.
-- Die Info zeigt Auflösung, Ton und Sprache – die Sprache als Fahne.
+  „OSD automatisch schließen“ gilt für das Video- und das Musik-OSD.
+- Die Info zeigt Auflösung, Ton und Sprache – die Sprache als Fahne. Der Ton steht in zwei Chips: die **Quelle**
+  (Codec, Stereo/5.1, Abtastrate, Bitrate) und bei Videos die **Ausgabe** (PCM mit Kanälen und Abtastrate oder
+  Passthrough).
 - **Bei Pause** wahlweise nichts, eine leichte Abdunklung oder Abdunklung mit Titel und Zeit.
 - **Mini-Player** in der Kopfzeile, solange etwas im Hintergrund läuft.
 - **„Als Nächstes“**: kurz vor dem Ende kündigt eine kleine Karte den nächsten Titel an.

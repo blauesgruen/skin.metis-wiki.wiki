@@ -113,8 +113,8 @@ Kacheln, Schaukasten** und **Fanart**. Jede Bibliothek merkt sich ihre Ansicht.
 - Mit CU LRC Lyrics: **Liedtexte**, bei LRC-Dateien zeitgenau mitlaufend.
 - Mit **Soloist** (Spotify Connect): Titel, Interpret, Cover, Songzeit, Restzeit und Fortschritt kommen direkt aus
   Soloist (Kodis eigene Zeit passt bei diesem Strom nicht). Spulen, Zufall und Wiederholen sind ausgeblendet, Vor,
-  Zurück und die Wiedergabeliste funktionieren. Der Chip „Spotify“ zeigt Codec und Bitrate, wenn Soloist sie meldet
-  (Properties `Soloist.Codec`, `Soloist.Bitrate`, `Soloist.Quality`), daneben die Ausgabe an Kodi (PCM).
+  Zurück und die Wiedergabeliste funktionieren. Neben dem Chip „Spotify“ stehen Codec, Bitrate und Qualität, wenn
+  Soloist sie meldet (Properties `Soloist.Codec`, `Soloist.Bitrate`, `Soloist.Quality`), dazu die Ausgabe (PCM).
 - Bei **Internetradio** steht das Senderlogo auf einer hellen Kachel.
 - Die Taste **Info** oder der **Augen-Knopf** im OSD blendet die Titelinfos aus und wieder ein; die Wahl bleibt erhalten.
   Bei Pause sind sie immer zu sehen, bei einem Titelwechsel erscheint kurz eine Titelkarte.
@@ -127,8 +127,8 @@ Kacheln, Schaukasten** und **Fanart**. Jede Bibliothek merkt sich ihre Ansicht.
 
 - **Video-OSD** in drei Gruppen: links Spuren, Untertitel und Einstellungen, in der Mitte die Steuerung, rechts Extras.
   „OSD automatisch schließen“ gilt für das Video- und das Musik-OSD.
-- Die Info zeigt Auflösung, Ton und Sprache – die Sprache als Fahne. Der Ton steht in zwei Chips: die **Quelle**
-  (Codec, Stereo/5.1, Abtastrate, Bitrate) und bei Videos die **Ausgabe** (PCM mit Kanälen und Abtastrate oder
+- Die Info zeigt Auflösung, Ton und Sprache – die Sprache als Fahne. Beim Ton hat jede Angabe einen eigenen Chip:
+  Codec, Stereo/5.1, Abtastrate, Bit-Tiefe (bei 16/24 Bit), Bitrate und bei Videos das **Ausgabeformat** (PCM oder
   Passthrough). Fehlt für eine Sprache die Fahne, steht ihr Kürzel im Chip; Tonspuren ohne Sprachangabe zeigen keinen.
 - **Bei Pause** wahlweise nichts, eine leichte Abdunklung oder Abdunklung mit Titel und Zeit.
 - **Mini-Player** in der Kopfzeile, solange etwas im Hintergrund läuft.

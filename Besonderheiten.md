@@ -113,9 +113,9 @@ Kacheln, Schaukasten** und **Fanart**. Jede Bibliothek merkt sich ihre Ansicht.
 - Mit CU LRC Lyrics: **Liedtexte**, bei LRC-Dateien zeitgenau mitlaufend.
 - Mit **Soloist** (Spotify Connect): Titel, Interpret, Cover, Songzeit, Restzeit und Fortschritt kommen direkt aus
   Soloist (Kodis eigene Zeit passt bei diesem Strom nicht). Spulen, Zufall und Wiederholen sind ausgeblendet, Vor,
-  Zurück und die Wiedergabeliste funktionieren. Neben dem Chip „Spotify“ stehen Codec, Bitrate und Qualität, wenn
-  Soloist sie meldet (Properties `Soloist.Codec`, `Soloist.Bitrate`, `Soloist.Quality`), dazu die Ausgabe an Kodi
-  mit Bit-Tiefe, Abtastrate und Bitrate (z. B. PCM · 16 bit · 48 kHz · 1536 kbit/s).
+  Zurück und die Wiedergabeliste funktionieren. Neben dem Chip „Spotify“ steht die Qualität,
+  die Spotify liefert, je Angabe ein Chip (Codec, Abtastrate, Bit-Tiefe, Bitrate, „Lossless“), dazu die Bit-Tiefe,
+  die bei Kodi ankommt (z. B. PCM · 24 bit). Die Werte meldet Soloist ab Version 0.3.91 selbst.
 - Bei **Internetradio** steht das Senderlogo auf einer hellen Kachel.
 - Die Taste **Info** oder der **Augen-Knopf** im OSD blendet die Titelinfos aus und wieder ein; die Wahl bleibt erhalten.
   Bei Pause sind sie immer zu sehen, bei einem Titelwechsel erscheint kurz eine Titelkarte.

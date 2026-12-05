@@ -114,9 +114,9 @@ Kacheln, Schaukasten** und **Fanart**. Jede Bibliothek merkt sich ihre Ansicht.
 - Mit **Soloist** (Spotify Connect): Titel, Interpret, Cover, Songzeit, Restzeit und Fortschritt kommen direkt aus
   Soloist (Kodis eigene Zeit passt bei diesem Strom nicht). Spulen, Zufall und Wiederholen sind ausgeblendet, Vor,
   Zurück und die Wiedergabeliste funktionieren. Neben dem Chip „Spotify“ steht die Qualität,
-  die Spotify liefert, je Angabe ein Chip (Codec, Abtastrate, Bitrate, „Lossless“), dazu die Bit-Tiefe,
-  die bei Kodi ankommt (z. B. PCM · 24 bit). Die Bit-Tiefe der Quelle steht nur, wenn Soloist keine Ausgabe-Bit-Tiefe
-  meldet. Die Werte meldet Soloist ab Version 0.3.91 selbst.
+  die Spotify liefert, je Angabe ein Chip (Codec, Abtastrate, Bit-Tiefe, Bitrate, „Lossless“), dazu „PCM“ für die
+  Ausgabe. Soloist überträgt immer in 24 bit; nur wenn es auf den Ersatzweg mit 16 bit ausweicht, steht das dort
+  (PCM · 16 bit). Die Werte meldet Soloist ab Version 0.3.91 selbst.
 - Bei **Internetradio** steht das Senderlogo auf einer hellen Kachel.
 - Die Taste **Info** oder der **Augen-Knopf** im OSD blendet die Titelinfos aus und wieder ein; die Wahl bleibt erhalten.
   Bei Pause sind sie immer zu sehen, bei einem Titelwechsel erscheint kurz eine Titelkarte.

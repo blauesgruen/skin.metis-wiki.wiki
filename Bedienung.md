@@ -79,6 +79,9 @@ Fortschritt, daneben die folgende). Die Ansicht wechselst du im Optionen-Panel.
 
 Welche Seite sich öffnet, wenn du im Menü TV oder Radio wählst, legt die Einstellung **„TV und Radio öffnen mit“** fest.
 
+In der Senderliste im Vollbild wechselst du mit **links/rechts** die Sendergruppe; die aktuelle Gruppe steht in der
+Überschrift.
+
 ## Wetter
 
 Mit einem Wetter-Addon zeigt der Bereich Wetter die aktuellen Werte und die Vorhersage; die Vorhersage gibt es auch

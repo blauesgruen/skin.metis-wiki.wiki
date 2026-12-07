@@ -7,6 +7,9 @@ Das Aussehen von Metis setzt sich aus vier Teilen zusammen, die du frei kombinie
 3. **Akzentfarbe** – die Farbe von Fokus, Hervorhebungen und Fortschritt
 4. **Effekte** – saisonale Akzente, Hintergrundeffekte und Lichtstreif
 
+![Alle Vorlagen und Motive nacheinander](bilder/motive.gif)
+*Standard, Kante, Papier, Beton, Motocross, Klettern, Bouldern und FLYNN.*
+
 Theme, Farbschema und Schrift wählst du unter **Skin-Einstellungen → Design und Vorlagen → Farbschema, Vorlage und
 Schrift** (das öffnet Kodis Oberflächeneinstellungen). Alles andere steht direkt in **Design und Vorlagen**, auch die
 **Schriftgröße** (Normal, Groß, Sehr groß), die für jede Schrift und jedes Motiv gilt.
@@ -30,10 +33,17 @@ Die Vorlagen ändern nur die Form – Ecken und Flächen. Farben, Schrift und In
 | **Papier** | abgerundet, flache Flächen ohne Verlauf |
 | **Beton** | eckig und flach |
 
-| | |
-|---|---|
-| ![Standard](bilder/startseite.jpg) **Standard** | ![Kante](bilder/theme_kante.jpg) **Kante** |
-| ![Papier](bilder/theme_papier.jpg) **Papier** | ![Beton](bilder/theme_beton.jpg) **Beton** |
+![Standard](bilder/startseite.jpg)
+*Standard*
+
+![Kante](bilder/theme_kante.jpg)
+*Kante*
+
+![Papier](bilder/theme_papier.jpg)
+*Papier*
+
+![Beton](bilder/theme_beton.jpg)
+*Beton*
 
 ## Motive
 
@@ -53,18 +63,22 @@ Schräge Kacheln mit ausgefranstem Rand, Schlammspritzer und Kratzer auf den Cov
 eine Startnummer **#1** am markierten Eintrag. Schrift *Teko*, Farbe Orange. Im Hintergrund weht **Staub** von rechts
 nach links.
 
-| | |
-|---|---|
-| ![Motocross Startseite](bilder/theme_motocross.jpg) | ![Motocross Poster](bilder/theme_motocross_poster.jpg) |
+![Motocross Startseite](bilder/theme_motocross.jpg)
+*Startseite*
+
+![Motocross Poster](bilder/theme_motocross_poster.jpg)
+*Poster-Ansicht*
 
 ### Klettern
 
 Kacheln wie Fels mit abgeschlagenen Ecken, Risse, Kanten und Klettergriffe mit Kreidespuren auf den Covern,
 Fortschritt als geflochtenes Seil. Schrift *Bitter*, Farbe Sand. Im Hintergrund schwebt **Kreidestaub** langsam nach oben.
 
-| | |
-|---|---|
-| ![Klettern Startseite](bilder/theme_klettern.jpg) | ![Klettern Poster](bilder/theme_klettern_poster.jpg) |
+![Klettern Startseite](bilder/theme_klettern.jpg)
+*Startseite*
+
+![Klettern Poster](bilder/theme_klettern_poster.jpg)
+*Poster-Ansicht*
 
 ### Bouldern
 
@@ -80,9 +94,11 @@ Kacheln mit Pixel-Treppen an den Ecken, grüne Leiterbahnen auf den Covern, Spei
 Eintrag, Fortschritt in Blöcken. Ganze Oberfläche in der Terminal-Schrift *IBM Plex Mono*, Positionen als „[3/21]“,
 Farbe Grün. Im Hintergrund fallen **Bits** (0 und 1) wie im Terminal.
 
-| | |
-|---|---|
-| ![FLYNN Startseite](bilder/theme_flynn.jpg) | ![FLYNN Poster](bilder/theme_flynn_poster.jpg) |
+![FLYNN Startseite](bilder/theme_flynn.jpg)
+*Startseite*
+
+![FLYNN Poster](bilder/theme_flynn_poster.jpg)
+*Poster-Ansicht*
 
 ## Farbschemata
 
@@ -95,9 +111,14 @@ Das Farbschema bestimmt Hintergrund, Flächen und Text. Es lässt sich mit jedem
 | **OLED** | reines Schwarz – schont OLED-Fernseher und spart Strom |
 | **Kontrast** | schwarzer Hintergrund mit hellen, kräftigen Linien für bessere Lesbarkeit |
 
-| | | |
-|---|---|---|
-| ![Hell](bilder/farbe_hell.jpg) **Hell** | ![OLED](bilder/farbe_oled.jpg) **OLED** | ![Kontrast](bilder/farbe_kontrast.jpg) **Kontrast** |
+![Hell](bilder/farbe_hell.jpg)
+*Hell*
+
+![OLED](bilder/farbe_oled.jpg)
+*OLED*
+
+![Kontrast](bilder/farbe_kontrast.jpg)
+*Kontrast*
 
 ## Akzentfarben
 

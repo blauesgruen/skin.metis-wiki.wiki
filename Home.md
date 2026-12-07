@@ -39,18 +39,32 @@ deine Musik, nicht der Skin selbst.
 | [Bereiche und Startseite](Bereiche) | Alle Bereiche, ihre Unterpunkte und Inhaltszeilen *(erzeugt)* |
 | [Einstellungen](Einstellungen) | Alle Skin-Einstellungen mit Erklärung und Standardwert *(erzeugt)* |
 
-<table>
-<tr>
-<td><a href="Motive"><img src="bilder/theme_motocross.jpg" alt="Motiv Motocross" width="260"></a></td>
-<td><a href="Motive"><img src="bilder/theme_flynn.jpg" alt="Motiv FLYNN" width="260"></a></td>
-<td><a href="Motive"><img src="bilder/theme_klettern.jpg" alt="Motiv Klettern" width="260"></a></td>
-</tr>
-<tr>
-<td><a href="Besonderheiten#zentrale"><img src="bilder/zentrale.jpg" alt="Zentrale" width="260"></a></td>
-<td><a href="Besonderheiten#widget-editor"><img src="bilder/widget_editor.jpg" alt="Widget-Editor" width="260"></a></td>
-<td><a href="Besonderheiten#musik-vollbild"><img src="bilder/musik_vollbild.jpg" alt="Musik-Vollbild" width="260"></a></td>
-</tr>
-</table>
+### Ein kurzer Rundgang
+
+Startseite, Schaukasten, Filminfo, Wiedergabe, Musik-Vollbild, das Motiv Motocross und die Zentrale:
+
+![Rundgang durch Metis](bilder/rundgang.gif)
+
+### Wiedergabe
+
+Bei kurzen Sprüngen zeigt Metis an der Seite die Sprungweite, wie man es von Videoportalen kennt. Drückst du mehrmals
+schnell, wächst sie mit (+10 s, +30 s, +1 min):
+
+![Sprung-Blase beim Springen](bilder/sprung.gif)
+
+![Player-Info mit Chips für Bild, Ton und Sprache](bilder/player_info.jpg)
+*Die Info-Taste zeigt Handlung, Titel und je Angabe einen Chip: Auflösung, Codec, Kanäle, Abtastrate und Ausgabe.*
+
+### Musik
+
+![Musik-Vollbild mit Schallplatte und Biografie](bilder/musik_schallplatte.jpg)
+*Hinter dem Cover dreht sich eine Schallplatte oder die CD, daneben die Biografie des Künstlers.*
+
+### Dein Aussehen
+
+![Motiv Motocross](bilder/theme_motocross.jpg)
+*Motiv Motocross: schräge Kacheln, Schlammspritzer, Startnummer am markierten Eintrag und Staub im Hintergrund.
+Weitere Motive, Vorlagen und Farbschemata: [Motive und Aussehen](Motive).*
 
 ## Installation und erster Start
 
@@ -84,7 +98,7 @@ Knöpfe und Zeilen aus. Die Liste mit Status und Installationsknopf findest du u
 | Library Data Provider | Zeile „Nächste Folgen“ |
 | Fritz Smart Home (script.program.fritzact) | FRITZ!DECT-Geräte als Zeile mit Schaltern |
 | Skinhelper Ping | Server-Status und Aufwecken (Wake on LAN) in Zentrale und Energiemenü |
-| Soloist (service.soloist) | Spotify Connect: Titel, Interpret, Cover und Songzeit im Musik-Player; ohne Liedtexte |
+| Soloist (service.soloist) | Spotify Connect: Titel, Interpret, Cover, Songzeit und die Qualität von Spotify im Musik-Player; ohne Liedtexte |
 | Autocompletion | Vorschläge über der Bildschirmtastatur |
 | Image Resource Select | Bildpakete (Wetter, Studios, Genres …) bequem auswählen |
 

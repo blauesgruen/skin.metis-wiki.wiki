@@ -95,16 +95,32 @@ Kacheln, Schaukasten** und **Fanart**. Jede Bibliothek merkt sich ihre Ansicht.
 - Bei Serien zeigt die Kachel, wie viele Folgen noch offen sind, und die Info bietet **„Weiter mit“** der nächsten Folge.
 - Addons in der **Detailliste**: rechts die Version und der Status (Update verfügbar, deaktiviert, defekt oder veraltet,
   in Repositorys „installiert“).
+- **Dateimanager und Dateiauswahl** mit Symbol vor jedem Eintrag und der Größe rechts.
+- **Senderliste im Vollbild**: links/rechts wechselt die Sendergruppe, die Überschrift zeigt die aktuelle Gruppe.
 
-| | |
-|---|---|
-| ![Poster](bilder/filme_poster.jpg) | ![Hüllen](bilder/filme_huellen.jpg) |
-| ![Schaukasten](bilder/filme_schaukasten.jpg) | ![Breit](bilder/filme_breit.jpg) |
-| ![Liste mit Infobereich](bilder/filme_liste.jpg) | ![Optionen-Panel](bilder/optionen.jpg) |
+![Schaukasten](bilder/filme_schaukasten.jpg)
+*Schaukasten: großes Bild des markierten Films, darunter die Reihe.*
+
+![Hüllen](bilder/filme_huellen.jpg)
+*Poster in Klarsichthüllen, der Rücken zeigt die Auflösung.*
+
+![Poster](bilder/filme_poster.jpg)
+*Poster mit Infobereich oben.*
+
+![Breit](bilder/filme_breit.jpg)
+*Breit: große Querformat-Kacheln.*
+
+![Liste mit Infobereich](bilder/filme_liste.jpg)
+*Liste mit Infobereich und Plaketten.*
+
+![Optionen-Panel](bilder/optionen.jpg)
+*Das Optionen-Panel am rechten Rand: Ansicht, Sortieren, Filtern und Suchen an einer Stelle.*
 
 ![Filminfo](bilder/filminfo.jpg)
+*Filminfo mit Besetzung, Plaketten und Knöpfen.*
 
 ![Serie: Weiter mit](bilder/serie_weiter.jpg)
+*Serien zeigen, wie viele Folgen noch offen sind.*
 
 ## Musik-Vollbild
 
@@ -113,17 +129,27 @@ Kacheln, Schaukasten** und **Fanart**. Jede Bibliothek merkt sich ihre Ansicht.
 - Mit CU LRC Lyrics: **Liedtexte**, bei LRC-Dateien zeitgenau mitlaufend.
 - Mit **Soloist** (Spotify Connect): Titel, Interpret, Cover, Songzeit, Restzeit und Fortschritt kommen direkt aus
   Soloist (Kodis eigene Zeit passt bei diesem Strom nicht). Spulen, Zufall und Wiederholen sind ausgeblendet, Vor,
-  Zurück und die Wiedergabeliste funktionieren. Neben dem Chip „Spotify“ steht die Qualität,
-  die Spotify liefert, je Angabe ein Chip (Codec, Abtastrate, Bit-Tiefe, Bitrate, „Lossless“), dazu „PCM“ für die
-  Ausgabe. Soloist überträgt immer in 24 bit; nur wenn es auf den Ersatzweg mit 16 bit ausweicht, steht das dort
-  (PCM · 16 bit). Die Werte meldet Soloist ab Version 0.3.91 selbst.
-- Bei **Internetradio** steht das Senderlogo auf einer hellen Kachel.
+  Zurück und die Wiedergabeliste funktionieren. Der Chip „Spotify“ trägt das offizielle Spotify-Symbol, daneben
+  steht die Qualität, die Spotify liefert, je Angabe ein Chip (Codec, Abtastrate, Bit-Tiefe, Bitrate, „Lossless“),
+  dazu „PCM“ für die Ausgabe. Soloist überträgt immer in 24 bit; nur wenn es auf den Ersatzweg mit 16 bit ausweicht,
+  steht das dort (PCM · 16 bit). Die Werte meldet Soloist ab Version 0.3.91 selbst.
+- Bei **Internetradio** und **PVR-Radio** steht das Senderlogo auf einer hellen Kachel; die Chips zeigen Kanäle und
+  Abtastrate, beim Puffern erscheint der Ladekreis.
 - Die Taste **Info** oder der **Augen-Knopf** im OSD blendet die Titelinfos aus und wieder ein; die Wahl bleibt erhalten.
   Bei Pause sind sie immer zu sehen, bei einem Titelwechsel erscheint kurz eine Titelkarte.
 
-| | |
-|---|---|
-| ![Musik-Vollbild](bilder/musik_vollbild.jpg) | ![Alben mit Infobereich](bilder/musik_alben.jpg) |
+![Musik-Vollbild mit Schallplatte](bilder/musik_schallplatte.jpg)
+*Schallplatte mit dem Cover als Etikett, rechts das Logo und die Biografie des Künstlers, unten Titel, Chips und Zeit.*
+
+![Wiedergabe über Soloist](bilder/soloist.jpg)
+*Wiedergabe über Soloist (Spotify Connect, nachgestellt mit freier Musik): Chip „Spotify“, die Qualität bei Spotify
+und die Songzeit aus Soloist.*
+
+![Musik-Vollbild mit CD](bilder/musik_vollbild.jpg)
+*Mit der CD des Albums statt der Schallplatte.*
+
+![Alben mit Infobereich](bilder/musik_alben.jpg)
+*Alben als Liste mit Infobereich.*
 
 ## Wiedergabe
 
@@ -132,11 +158,35 @@ Kacheln, Schaukasten** und **Fanart**. Jede Bibliothek merkt sich ihre Ansicht.
 - Die Info zeigt Auflösung, Ton und Sprache – die Sprache als Fahne. Beim Ton hat jede Angabe einen eigenen Chip:
   Codec, Stereo/5.1, Abtastrate, Bit-Tiefe (bei 16/24 Bit), Bitrate und bei Videos das **Ausgabeformat** (PCM oder
   Passthrough). Fehlt für eine Sprache die Fahne, steht ihr Kürzel im Chip; Tonspuren ohne Sprachangabe zeigen keinen.
+- **Sprungweite an der Seite**: Bei kurzen Sprüngen (links/rechts) erscheint auf der Seite der Sprungrichtung kurz
+  die Sprungweite. Drückst du mehrmals schnell, wächst sie mit, die Leiste läuft schon zum Ziel. Das gilt auch im
+  Musik-Vollbild.
+- **Springen zu einer Zeit**: Ziffern während der Wiedergabe zeigen „Springen zu 12:30“; beim Spulen stehen Symbol
+  und Geschwindigkeit in der Mitte.
+- **Live-TV und Radio**: Pufferstand unter der Leiste, Chips für laufende Aufnahme und Tempo-Wiedergabe, bei
+  Timeshift der gepufferte Bereich und der Abstand zum Live-Bild.
+- **Kapitel** mit Nummer und Name unter der Leiste, Schnitte und Szenenmarken als Striche auf der Leiste.
 - **Bei Pause** wahlweise nichts, eine leichte Abdunklung oder Abdunklung mit Titel und Zeit.
 - **Mini-Player** in der Kopfzeile, solange etwas im Hintergrund läuft.
-- **„Als Nächstes“**: kurz vor dem Ende kündigt eine kleine Karte den nächsten Titel an.
+- **„Danach“**: kurz vor dem Ende kündigt eine kleine Karte den nächsten Titel an.
+
+![Sprung-Blase](bilder/sprung.gif)
+*Dreimal schnell vor: +10 s, +30 s, +1 min, danach springt der Film.*
+
+![Player-Info](bilder/player_info.jpg)
+*Info-Taste: Handlung, Clearlogo, Jahr und Genre, Chips für Bild und Ton, Fortschritt mit Uhrzeit und Ende.*
 
 ![Video-OSD](bilder/video_osd.jpg)
+*Video-OSD in drei Gruppen.*
+
+![Pause mit Titel und Zeit](bilder/player_pause.jpg)
+*Bei Pause: Abdunklung mit Titel und Zeit.*
+
+![Karte Danach](bilder/player_danach.jpg)
+*Kurz vor dem Ende: „Danach“ mit dem nächsten Titel und den verbleibenden Sekunden.*
+
+![Wiedergabe-Details](bilder/wiedergabe_details.jpg)
+*Wiedergabe-Details: Decoder, Videostream, Bitrate, Puffer und CPU-Last.*
 
 ## Wetter
 
@@ -154,9 +204,8 @@ FLYNN), die Kachelformen, Fokusrahmen, Schrift und einen eigenen Hintergrundeffe
 Farbschemata, sieben Akzentfarben plus eigene oder zufällige Farbe und **saisonale Effekte** zu Jahreszeit und
 Feiertagen. Alles im Detail mit Bildern: **[Motive und Aussehen](Motive)**.
 
-| | | |
-|---|---|---|
-| ![Motocross](bilder/theme_motocross.jpg) | ![FLYNN](bilder/theme_flynn.jpg) | ![Bouldern](bilder/theme_bouldern.jpg) |
+![FLYNN](bilder/theme_flynn_poster.jpg)
+*Motiv FLYNN: Pixel-Treppen, Leiterbahnen auf den Covern, Terminal-Schrift.*
 
 ## Einstellungen mit Erklärung
 

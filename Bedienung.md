@@ -97,6 +97,13 @@ als Startseiten-Zeile.
 - Läuft etwas im Hintergrund, zeigt der **Mini-Player** oben in der Mitte Titel, Zeit und Fortschritt;
   OK bzw. Klick öffnet das Vollbild.
 - In den letzten Sekunden kündigt eine Karte an, was als Nächstes kommt.
+- **Springen** mit links/rechts: An der Seite der Sprungrichtung erscheint kurz die Sprungweite (z. B. „+30 s“);
+  mehrmals schnell gedrückt, wächst sie mit. Die Leiste zeigt dabei schon das Ziel. **Zifferntasten** springen zu
+  einer Zeit (z. B. 1, 3, 0, 0 = 13:00) – oben rechts steht die Eingabe, OK springt. Bei Live-TV wählen die Ziffern
+  den Sender.
+- Bei **Live-TV und Radio** steht unter der Leiste der Pufferstand; puffert das Backend (Timeshift), zeigt die Leiste
+  den gepufferten Bereich und die Zeile den Abstand zum Live-Bild. Ein Aufnahme-Chip zeigt, wenn der Sender gerade
+  aufgenommen wird; Kapitel (Nummer und Name) stehen mittig unter der Leiste.
 - **Musik-Vollbild**: Cover mit drehender CD oder Schallplatte, Biografie und Liedtext (mit Addons). Bei **Radio**
   steht das Senderlogo auf einer hellen Kachel. Die Taste **Info** oder der Knopf mit dem **Auge** im OSD blendet die
   Titelinfos aus und wieder ein; die Wahl bleibt erhalten, das Symbol zeigt sie (offenes Auge = an). Bei Pause und

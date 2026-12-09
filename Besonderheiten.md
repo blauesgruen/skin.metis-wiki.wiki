@@ -158,6 +158,8 @@ und die Songzeit aus Soloist.*
 - Die Info zeigt Auflösung, Ton und Sprache – die Sprache als Fahne. Beim Ton hat jede Angabe einen eigenen Chip:
   Codec, Stereo/5.1, Abtastrate, Bit-Tiefe (bei 16/24 Bit), Bitrate und bei Videos das **Ausgabeformat** (PCM oder
   Passthrough). Fehlt für eine Sprache die Fahne, steht ihr Kürzel im Chip; Tonspuren ohne Sprachangabe zeigen keinen.
+- **Spurauswahl mit Fahnen**: Bei Audio- und Untertitelspuren steht rechts die Fahne der Sprache – auch wenn die Spur
+  nur ein Kürzel trägt („dk“, „ger“, „pt-BR“ mit brasilianischer Fahne).
 - **Sprungweite an der Seite**: Bei kurzen Sprüngen (links/rechts) erscheint auf der Seite der Sprungrichtung kurz
   die Sprungweite. Drückst du mehrmals schnell, wächst sie mit, die Leiste läuft schon zum Ziel. Das gilt auch im
   Musik-Vollbild.

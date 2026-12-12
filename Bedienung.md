@@ -105,7 +105,7 @@ als Startseiten-Zeile.
   den gepufferten Bereich und die Zeile den Abstand zum Live-Bild. Ein Aufnahme-Chip zeigt, wenn der Sender gerade
   aufgenommen wird; Kapitel (Nummer und Name) stehen mittig unter der Leiste.
 - **Musik-Vollbild**: Cover mit drehender CD oder Schallplatte, Biografie und Liedtext (mit Addons). Bei **Radio**
-  steht das Senderlogo auf einer hellen Kachel. Die Taste **Info** oder der Knopf mit dem **Auge** im OSD blendet die
+  steht das Senderlogo im Infobereich, groß nur ein Künstlerbild (wenn ein Addon eines liefert). Die Taste **Info** oder der Knopf mit dem **Auge** im OSD blendet die
   Titelinfos aus und wieder ein; die Wahl bleibt erhalten, das Symbol zeigt sie (offenes Auge = an). Bei Pause und
   beim Spulen sind die Infos immer zu sehen, bei einem Titelwechsel erscheint kurz eine Titelkarte.
 

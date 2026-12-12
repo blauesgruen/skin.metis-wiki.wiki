@@ -133,8 +133,9 @@ Kacheln, Schaukasten** und **Fanart**. Jede Bibliothek merkt sich ihre Ansicht.
   steht die Qualität, die Spotify liefert, je Angabe ein Chip (Codec, Abtastrate, Bit-Tiefe, Bitrate, „Lossless“),
   dazu „PCM“ für die Ausgabe. Soloist überträgt immer in 24 bit; nur wenn es auf den Ersatzweg mit 16 bit ausweicht,
   steht das dort (PCM · 16 bit). Die Werte meldet Soloist ab Version 0.3.91 selbst.
-- Bei **Internetradio** und **PVR-Radio** steht das Senderlogo auf einer hellen Kachel; die Chips zeigen Kanäle und
-  Abtastrate, beim Puffern erscheint der Ladekreis.
+- Bei **Internetradio** und **PVR-Radio** steht das Senderlogo klein im Infobereich; liefert ein Addon ein Bild des
+  Künstlers, erscheint es groß oben links. Die Chips zeigen Kanäle und Abtastrate, beim Puffern erscheint der Ladekreis.
+  Titel aus Addons wie Spotify oder Podcasts gelten nicht als Radio und bekommen Cover und CD.
 - Die Taste **Info** oder der **Augen-Knopf** im OSD blendet die Titelinfos aus und wieder ein; die Wahl bleibt erhalten.
   Bei Pause sind sie immer zu sehen, bei einem Titelwechsel erscheint kurz eine Titelkarte.
 
@@ -170,7 +171,8 @@ und die Songzeit aus Soloist.*
 - **Kapitel** mit Nummer und Name unter der Leiste, Schnitte und Szenenmarken als Striche auf der Leiste.
 - **Bei Pause** wahlweise nichts, eine leichte Abdunklung oder Abdunklung mit Titel und Zeit.
 - **Mini-Player** in der Kopfzeile, solange etwas im Hintergrund läuft.
-- **„Danach“**: kurz vor dem Ende kündigt eine kleine Karte den nächsten Titel an.
+- **„Danach“**: kurz vor dem Ende kündigt eine kleine Karte den nächsten Titel an – höchstens 30 Sekunden lang,
+  nicht bei Live-TV und Radio.
 
 ![Sprung-Blase](bilder/sprung.gif)
 *Dreimal schnell vor: +10 s, +30 s, +1 min, danach springt der Film.*

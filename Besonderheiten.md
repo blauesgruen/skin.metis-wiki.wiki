@@ -124,19 +124,20 @@ Kacheln, Schaukasten** und **Fanart**. Jede Bibliothek merkt sich ihre Ansicht.
 
 ## Musik-Vollbild
 
-- Hinter dem Cover **dreht sich eine Scheibe**: das CD-Bild des Albums oder eine Schallplatte mit dem Cover als Etikett.
+- Oben links **dreht sich eine Scheibe**: das CD-Bild des Albums oder eine Schallplatte mit dem Cover als Etikett. Das
+  Cover selbst steht unten im Infobereich; daneben ist Platz für Künstler-Logo und Biografie.
 - Mit Artist Slideshow: **Bilder des Künstlers** als Hintergrund und seine **Biografie**.
 - Mit CU LRC Lyrics: **Liedtexte**, bei LRC-Dateien zeitgenau mitlaufend.
 - Mit **Soloist** (Spotify Connect): Titel, Interpret, Cover, Songzeit, Restzeit und Fortschritt kommen direkt aus
   Soloist (Kodis eigene Zeit passt bei diesem Strom nicht). Spulen, Zufall und Wiederholen sind ausgeblendet, Vor,
-  Zurück und die Wiedergabeliste funktionieren. Der Chip „Spotify“ trägt das offizielle Spotify-Symbol, daneben
+  Zurück und die Wiedergabeliste funktionieren. Der rote Chip „Spotify“ trägt das Spotify-Symbol, daneben
   steht die Qualität, die Spotify liefert, je Angabe ein Chip (Codec, Abtastrate, Bit-Tiefe, Bitrate, „Lossless“),
   dazu „PCM“ für die Ausgabe. Soloist überträgt immer in 24 bit; nur wenn es auf den Ersatzweg mit 16 bit ausweicht,
   steht das dort (PCM · 16 bit). Die Werte meldet Soloist ab Version 0.3.91 selbst.
 - Bei **Internetradio**, **PVR-Radio** und **Soloist** stehen Senderlogo bzw. Cover klein im Infobereich; groß oben
   links erscheint ein Zusatzbild, wenn es eines gibt – zuerst von Soloist, dann aus Kodi, Logos vor Fotos. Ohne Bild
   bleibt die Fläche frei. Bei Radio zeigen die Chips Kanäle und Abtastrate, beim Puffern erscheint der Ladekreis.
-  Titel aus Addons wie Spotify oder Podcasts gelten nicht als Radio und bekommen Cover und CD.
+  Titel aus Addons wie Spotify oder Podcasts gelten nicht als Radio und bekommen die Scheibe.
 - Die Taste **Info** oder der **Augen-Knopf** im OSD blendet die Titelinfos aus und wieder ein; die Wahl bleibt erhalten.
   Bei Pause sind sie immer zu sehen, bei einem Titelwechsel erscheint kurz eine Titelkarte.
 

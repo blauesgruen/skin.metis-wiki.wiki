@@ -89,7 +89,6 @@ Die Skin-Einstellungen öffnest du über **Einstellungen → Skin-Einstellungen*
 | Einstellung | Wirkung | Standard |
 |---|---|---|
 | Bei Pause | Lege fest, was der Bildschirm zeigt, solange ein Video pausiert: nichts, eine leichte Abdunklung oder Abdunklung mit Titel und Zeit. | Abdunkeln |
-| Künstler-Diashow | Zeigt im Musik-Vollbild Bilder des Künstlers im Hintergrund (Addon ArtistSlideshow). | an |
 | Scheibe im Musik-Vollbild | Hinter dem Cover dreht sich während der Musik eine Scheibe: das CD-Bild des Albums oder eine Schallplatte mit dem Cover als Etikett. | CD |
 | OSD automatisch schließen | Schließt das Wiedergabemenü nach der gewählten Zeit ohne Eingabe. | Aus |
 | Mini-Player | Läuft eine Wiedergabe außerhalb des Vollbilds, zeigt die Kopfzeile Titel, Zeit und Fortschritt. OK oder ein Klick öffnet das Vollbild. | an |

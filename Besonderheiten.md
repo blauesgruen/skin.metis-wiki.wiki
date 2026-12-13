@@ -135,7 +135,7 @@ Kacheln, Schaukasten** und **Fanart**. Jede Bibliothek merkt sich ihre Ansicht.
   dazu „PCM“ für die Ausgabe. Soloist überträgt immer in 24 bit; nur wenn es auf den Ersatzweg mit 16 bit ausweicht,
   steht das dort (PCM · 16 bit). Die Werte meldet Soloist ab Version 0.3.91 selbst.
 - Bei **Internetradio**, **PVR-Radio** und **Soloist** stehen Senderlogo bzw. Cover klein im Infobereich; groß oben
-  links erscheint ein Zusatzbild, wenn es eines gibt – zuerst von Soloist, dann aus Kodi, Logos vor Fotos. Ohne Bild
+  links erscheint ein Zusatzbild, wenn es eines gibt – Logos vor Fotos, jeweils zuerst von Soloist, dann aus Kodi. Ohne Bild
   bleibt die Fläche frei. Bei Radio zeigen die Chips Kanäle und Abtastrate, beim Puffern erscheint der Ladekreis.
   Titel aus Addons wie Spotify oder Podcasts gelten nicht als Radio und bekommen die Scheibe.
 - Die Taste **Info** oder der **Augen-Knopf** im OSD blendet die Titelinfos aus und wieder ein; die Wahl bleibt erhalten.

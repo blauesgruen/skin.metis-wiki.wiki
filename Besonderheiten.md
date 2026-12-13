@@ -130,7 +130,7 @@ Kacheln, Schaukasten** und **Fanart**. Jede Bibliothek merkt sich ihre Ansicht.
 - Mit CU LRC Lyrics: **Liedtexte**, bei LRC-Dateien zeitgenau mitlaufend.
 - Mit **Soloist** (Spotify Connect): Titel, Interpret, Cover, Songzeit, Restzeit und Fortschritt kommen direkt aus
   Soloist (Kodis eigene Zeit passt bei diesem Strom nicht). Spulen, Zufall und Wiederholen sind ausgeblendet, Vor,
-  Zurück und die Wiedergabeliste funktionieren. Der rote Chip „Spotify“ trägt das Spotify-Symbol, daneben
+  Zurück und die Wiedergabeliste funktionieren. Der grüne Chip „Spotify“ trägt das schwarze Spotify-Symbol, daneben
   steht die Qualität, die Spotify liefert, je Angabe ein Chip (Codec, Abtastrate, Bit-Tiefe, Bitrate, „Lossless“),
   dazu „PCM“ für die Ausgabe. Soloist überträgt immer in 24 bit; nur wenn es auf den Ersatzweg mit 16 bit ausweicht,
   steht das dort (PCM · 16 bit). Die Werte meldet Soloist ab Version 0.3.91 selbst.

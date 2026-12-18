@@ -136,7 +136,7 @@ Kacheln, Schaukasten** und **Fanart**. Jede Bibliothek merkt sich ihre Ansicht.
   steht das dort (PCM · 16 bit). Die Werte meldet Soloist ab Version 0.3.91 selbst.
 - Bei **Internetradio**, **PVR-Radio** und **Soloist** stehen Senderlogo bzw. Cover klein im Infobereich; groß oben
   links erscheint ein Zusatzbild, wenn es eines gibt – Logos vor Fotos, jeweils zuerst von Soloist, dann aus Kodi. Fotos
-  werden quadratisch von oben zugeschnitten und haben die Ecken der Karten. Ohne Bild bleibt die Fläche frei. Liefert
+  sind nicht größer als ein Logo, werden quadratisch von oben zugeschnitten und haben die Ecken der Karten. Ohne Bild bleibt die Fläche frei. Liefert
   Soloist das CD-Bild des Albums (ab Soloist 0.3.107), dreht sich die CD auch bei Soloist hinter dem Cover. Bei Radio zeigen die Chips Kanäle und Abtastrate, beim Puffern erscheint der Ladekreis.
   Titel aus Addons wie Spotify oder Podcasts gelten nicht als Radio und bekommen die Scheibe.
 - Die Taste **Info** oder der **Augen-Knopf** im OSD blendet die Titelinfos aus und wieder ein; die Wahl bleibt erhalten.

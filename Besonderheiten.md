@@ -125,7 +125,7 @@ Kacheln, Schaukasten** und **Fanart**. Jede Bibliothek merkt sich ihre Ansicht.
 ## Musik-Vollbild
 
 - Hinter dem Cover im Infobereich **dreht sich eine Scheibe** und schaut zur Hälfte heraus: das CD-Bild des Albums oder
-  eine Schallplatte mit dem Cover als Etikett. Oben links stehen Künstler-Logo und Biografie über die ganze Breite.
+  eine Schallplatte mit dem CD-Bild als Etikett (ohne CD-Bild: das Cover). Oben links stehen Künstler-Logo und Biografie über die ganze Breite.
 - Mit Artist Slideshow: **Bilder des Künstlers** als Hintergrund und seine **Biografie**.
 - Mit CU LRC Lyrics: **Liedtexte**, bei LRC-Dateien zeitgenau mitlaufend.
 - Mit **Soloist** (Spotify Connect): Titel, Interpret, Cover, Songzeit, Restzeit und Fortschritt kommen direkt aus

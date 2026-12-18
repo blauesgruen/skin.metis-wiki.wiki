@@ -139,6 +139,10 @@ Kacheln, Schaukasten** und **Fanart**. Jede Bibliothek merkt sich ihre Ansicht.
   sind nicht größer als ein Logo, werden quadratisch von oben zugeschnitten und haben die Ecken der Karten. Ohne Bild bleibt die Fläche frei. Liefert
   Soloist das CD-Bild des Albums (ab Soloist 0.3.107), dreht sich die CD auch bei Soloist hinter dem Cover. Bei Radio zeigen die Chips Kanäle und Abtastrate, beim Puffern erscheint der Ladekreis.
   Titel aus Addons wie Spotify oder Podcasts gelten nicht als Radio und bekommen die Scheibe.
+- **Biografie und Angaben zum Künstler** (Genre, Gründung bzw. Geburt, Herkunft) kommen bei Soloist von Soloist selbst
+  (ab Soloist 0.3.110: Kodi-Bibliothek, sonst Wikipedia und MusicBrainz), sonst von Artist Slideshow bzw. aus Kodi. Sie
+  stehen im Musik-Vollbild unter der Biografie und in den Details. Stammt der Text aus Wikipedia, steht dort
+  „Quelle: Wikipedia“.
 - Die Taste **Info** oder der **Augen-Knopf** im OSD blendet die Titelinfos aus und wieder ein; die Wahl bleibt erhalten.
   Bei Pause sind sie immer zu sehen, bei einem Titelwechsel erscheint kurz eine Titelkarte.
 

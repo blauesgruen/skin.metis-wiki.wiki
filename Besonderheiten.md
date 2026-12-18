@@ -143,6 +143,9 @@ Kacheln, Schaukasten** und **Fanart**. Jede Bibliothek merkt sich ihre Ansicht.
   (ab Soloist 0.3.110: Kodi-Bibliothek, sonst Wikipedia und MusicBrainz), sonst von Artist Slideshow bzw. aus Kodi. Sie
   stehen im Musik-Vollbild unter der Biografie und in den Details. Stammt der Text aus Wikipedia, steht dort
   „Quelle: Wikipedia“.
+- Der OSD-Knopf **Details** zeigt beim Musikhören unter dem Text die **Interpreten mit Foto**, wie die Besetzung bei
+  Filmen: Titel aus der Bibliothek mit allen Interpreten, Streams und Soloist über den Namen (nur bei genau gleichem
+  Namen in der Bibliothek), sonst das Foto, das Soloist liefert. Ohne Foto entfällt die Reihe und der Text ist länger.
 - Die Taste **Info** oder der **Augen-Knopf** im OSD blendet die Titelinfos aus und wieder ein; die Wahl bleibt erhalten.
   Bei Pause sind sie immer zu sehen, bei einem Titelwechsel erscheint kurz eine Titelkarte.
 

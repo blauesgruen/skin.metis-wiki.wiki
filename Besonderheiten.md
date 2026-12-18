@@ -145,7 +145,8 @@ Kacheln, Schaukasten** und **Fanart**. Jede Bibliothek merkt sich ihre Ansicht.
   „Quelle: Wikipedia“.
 - Der OSD-Knopf **Details** zeigt beim Musikhören unter dem Text die **Interpreten mit Foto**, wie die Besetzung bei
   Filmen: Titel aus der Bibliothek mit allen Interpreten, Streams und Soloist über den Namen (nur bei genau gleichem
-  Namen in der Bibliothek), sonst das Foto, das Soloist liefert. Ohne Foto entfällt die Reihe und der Text ist länger.
+  Namen in der Bibliothek). Sonst zeigt die Reihe die Fotos, die Soloist zum ersten Künstler liefert (ab Soloist
+  0.3.112 bis zu zehn, quadratisch, der Name einmal darüber). Ohne Foto entfällt die Reihe und der Text ist länger.
 - Die Taste **Info** oder der **Augen-Knopf** im OSD blendet die Titelinfos aus und wieder ein; die Wahl bleibt erhalten.
   Bei Pause sind sie immer zu sehen, bei einem Titelwechsel erscheint kurz eine Titelkarte.
 

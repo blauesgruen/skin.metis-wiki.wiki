@@ -58,8 +58,9 @@ Fernbedienung springst du zum Anfangsbuchstaben (wie bei SMS: 7 einmal = P, zwei
 zeigt ein großer Buchstabe in der Mitte, wo du bist. Mit Maus oder Touch: Optionen-Panel → „Springen zu Buchstabe“.
 
 **Dialoge mit langen Listen** (Auswahl, Dateibrowser, Einstellungen, Kanalverwaltung, Songverlauf): Zu den Knöpfen
-darunter (OK, Abbrechen …) kommst du mit *rechts* von jeder Zeile aus oder mit *hoch* auf dem ersten Eintrag; *links*
-führt zurück auf dieselbe Zeile, *runter* an den Listenanfang. Auf Zeilen, die mit *rechts* einen Wert ändern
+darunter (OK, Abbrechen …) kommst du von jeder Zeile aus mit *rechts* – bei langen Listen erst auf die Bildlaufleiste
+(mit *hoch*/*runter* seitenweise blättern), mit noch einmal *rechts* weiter zu den Knöpfen – oder mit *hoch* auf dem
+ersten Eintrag; *links* führt zurück auf die markierte Zeile, *runter* an den Listenanfang. Auf Zeilen, die mit *rechts* einen Wert ändern
 (Drehfelder, Schieberegler), nimmst du *hoch* vom Anfang oder *runter* vom Ende.
 
 ![Poster-Ansicht](bilder/filme_poster.jpg)

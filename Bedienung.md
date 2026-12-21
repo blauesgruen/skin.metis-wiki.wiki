@@ -57,6 +57,11 @@ Filtern, Suchen und Bibliothek aktualisieren. So erreichst du es:
 Fernbedienung springst du zum Anfangsbuchstaben (wie bei SMS: 7 einmal = P, zweimal = Q …); beim schnellen Blättern
 zeigt ein großer Buchstabe in der Mitte, wo du bist. Mit Maus oder Touch: Optionen-Panel → „Springen zu Buchstabe“.
 
+**Dialoge mit langen Listen** (Auswahl, Dateibrowser, Einstellungen, Kanalverwaltung, Songverlauf): Zu den Knöpfen
+darunter (OK, Abbrechen …) kommst du mit *rechts* von jeder Zeile aus oder mit *hoch* auf dem ersten Eintrag; *links*
+führt zurück auf dieselbe Zeile, *runter* an den Listenanfang. Auf Zeilen, die mit *rechts* einen Wert ändern
+(Drehfelder, Schieberegler), nimmst du *hoch* vom Anfang oder *runter* vom Ende.
+
 ![Poster-Ansicht](bilder/filme_poster.jpg)
 
 ![Schaukasten](bilder/filme_schaukasten.jpg)

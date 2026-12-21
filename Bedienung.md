@@ -57,11 +57,12 @@ Filtern, Suchen und Bibliothek aktualisieren. So erreichst du es:
 Fernbedienung springst du zum Anfangsbuchstaben (wie bei SMS: 7 einmal = P, zweimal = Q …); beim schnellen Blättern
 zeigt ein großer Buchstabe in der Mitte, wo du bist. Mit Maus oder Touch: Optionen-Panel → „Springen zu Buchstabe“.
 
-**Dialoge mit langen Listen** (Auswahl, Dateibrowser, Einstellungen, Kanalverwaltung, Songverlauf): Zu den Knöpfen
-darunter (OK, Abbrechen …) kommst du von jeder Zeile aus mit *rechts* – bei langen Listen erst auf die Bildlaufleiste
-(mit *hoch*/*runter* seitenweise blättern), mit noch einmal *rechts* weiter zu den Knöpfen – oder mit *hoch* auf dem
-ersten Eintrag; *links* führt zurück auf die markierte Zeile, *runter* an den Listenanfang. Auf Zeilen, die mit *rechts* einen Wert ändern
-(Drehfelder, Schieberegler), nimmst du *hoch* vom Anfang oder *runter* vom Ende.
+**Dialoge mit langen Listen** (Auswahl, Dateibrowser, Einstellungen, Addon-Einstellungen, Songverlauf): Die Knöpfe
+(OK, Abbrechen …) stehen rechts in einer Spalte. Du erreichst sie von jeder Zeile aus mit *rechts* – bei langen Listen
+erst auf die Bildlaufleiste (mit *hoch*/*runter* seitenweise blättern), mit noch einmal *rechts* weiter zu den Knöpfen.
+*Links* führt zurück auf die markierte Zeile. Listen laufen am Ende wieder zum Anfang (und umgekehrt). In
+Einstellungen ändert *rechts* auf Drehfeldern und Reglern den Wert; dort kommst du mit *hoch* vom ersten oder *runter*
+vom letzten Eintrag zu den Knöpfen.
 
 ![Poster-Ansicht](bilder/filme_poster.jpg)
 

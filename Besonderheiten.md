@@ -86,6 +86,9 @@ Autocompletion erscheinen schon beim Tippen Vorschläge.
 Filme, Serien und Musik gibt es in vielen Ansichten: **Liste, Detailliste, Poster, Querformat, Breit, Quadratisch,
 Kacheln, Schaukasten** und **Fanart**. Jede Bibliothek merkt sich ihre Ansicht.
 
+- **Marken auf Karten und in Listen**: gesehen, angefangen, Zahl ungesehener Folgen und Filme, dazu kleine Symbole für
+  mehrere Filmversionen, Extras und Filmreihen. **„Neu“** kennzeichnet Ungesehenes aus den letzten 14 Tagen
+  (abschaltbar unter Medienansichten > „Neues kennzeichnen“). Im TV: Premiere, Finale, Live und Neu.
 - **Hüllen**: Poster in Klarsichthüllen mit Klammern und Glanz, auf Wunsch mit farbigem Rücken je Auflösung
   (8K, 4K, 1080 …).
 - **Optionen-Panel** am rechten Rand statt verschachtelter Menüs: Ansicht, Sortieren, Filtern, Suchen, Springen zu

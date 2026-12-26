@@ -60,6 +60,7 @@ Die Skin-Einstellungen öffnest du über **Einstellungen → Skin-Einstellungen*
 | Einstellung | Wirkung | Standard |
 |---|---|---|
 | Gesehen- und Fortschrittsmarken | Zeigt eine Marke auf gesehenen Einträgen und einen Fortschrittsbalken auf begonnenen. | an |
+| Neues kennzeichnen | Kennzeichnet ungesehene Filme, Serien und Folgen, die in den letzten 14 Tagen dazugekommen sind, mit „Neu“. | an |
 | Infobereich in der Listenansicht | Zeigt Bild, Details und Handlung des markierten Eintrags neben der Liste. | an |
 | Hüllen in Posteransichten | Zeigt die Cover in den Posteransichten (Poster, Schaukasten) in Klarsichthüllen mit Klammern und Glanz. | aus |
 | Qualitätsmarker an der Hülle | Hüllen: zeigt die Auflösung des Videos als farbigen Rücken mit Schrift – jede Auflösung in eigener Farbe (8K, 4K, 1080, 720, 576, 540, 480). | an |
